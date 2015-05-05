@@ -1,6 +1,6 @@
 **[[Home]]**
 * [[Design brief]]
-* [[Concept description]]
+* [[Concept overview]]
 
 **Research**
 * [[Benchmark]]
@@ -8,6 +8,7 @@
 * [[IoT object]]
 
 **Concept**
-* [[Concept specifications]]
+* [[Specifications]]
+* [[Description]]
 
 **[[Links]]**
