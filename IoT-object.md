@@ -2,7 +2,7 @@
 
 Our concept includes some kind of interactive object. This in addition to the app and the display screen. This object is intended to be placed in Niagara's garden. The function with the object is to register app-users that interact with it and to reveal or generate the 'virtual treasures' that can be found on certain 'treasure locations'.
 
-### Basic functionality
+### Minimum functionality
 
 The primary abilities of this object are:
 - Internet connectivity
@@ -10,7 +10,7 @@ The primary abilities of this object are:
 - User communication directly to the object
 - Feedback to user interaction
 
-## Hardware
+## Object parts
 ### Base module
 
 There are two very common options for creating an internet connected object that can register user input; by using an Arduino or by using a Raspberry Pi. The Raspberry Pi is a small single board computer running a version of Linux while the Arduino is a micro controller board made specifically for easy prototyping of electronic devices.
@@ -37,8 +37,12 @@ It costs 500 sek on Arduino's store page.
 
 **Using both Arduino AND Raspberry Pi**
 
-Here is an example from Firebase's blog where both the Raspberry Pi and Arduino Uno are combined to create an IoT object.
+Here is an example from Firebase's blog where both the Raspberry Pi and Arduino Uno are combined to create an IoT object.<br>
 [[https://www.firebase.com/blog/2014-09-22-realtime-iot-dev-with-firebase.html]]
+
+### Firebase integration
+
+**REST api**
 
 
 ###User communication
@@ -56,7 +60,5 @@ To give instant feedback to users interacting with the object
 
 **LEDs/Lights**
 
-##Software
-### Firebase integration
 
 ## Costs
