@@ -1,10 +1,8 @@
 # IoT object
 
-## Basic description
-
 Our concept includes some kind of interactive object. This in addition to the app and the display screen. This object is intended to be placed in Niagara's garden. The function with the object is to register app-users that interact with it and to reveal or generate the 'virtual treasures' that can be found on certain 'treasure locations'.
 
-## Basic functionality
+### Basic functionality
 
 The primary abilities of this object are:
 - Internet connectivity
