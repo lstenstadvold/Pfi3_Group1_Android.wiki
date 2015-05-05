@@ -8,5 +8,6 @@
 * [[IoT object]]
 
 **Concept**
+* [[Concept specifications]]
 
 **[[Links]]**
