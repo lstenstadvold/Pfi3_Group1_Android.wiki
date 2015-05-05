@@ -21,6 +21,9 @@ The Raspberry Pi comes with internet connectivity even in its more basic models 
 
 To let the Arduino communicate to the Firebase cloud it must be connected to the internet.  There are a few different options for doing this.
 
+**Connected to computer**
+This could be satisfactory for presentation purposes and would also be free. However, it would also need a program running on the computer to send/receive data from Arduino/Firebase. The complexity would not be less and a more complete solution is preferable.
+
 **Wifi-/Ethernet-shield**
 An extra module is placed on top of a common Arduino Uno. This can connect to the internet through either wifi or a ethernet cable. Wifi will probably be better for the mobility of the finished object. Even while the object itself will be stationary and wired up to a electric outlet it is much preferred to not have to draw an ethernet cable outdoors. That said, Mah's wifi-coverage/connection is not the best. (Hopefully the new building will be equipped with new routers.)
 
