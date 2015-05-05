@@ -10,47 +10,50 @@ The primary abilities of this object are:
 - User communication directly to the object
 - Feedback to user interaction
 
-## Base module
+## Hardware
+### Base module
 
 There are two very common options for creating an internet connected object that can register user input; by using an Arduino or by using a Raspberry Pi. The Raspberry Pi is a small single board computer running a version of Linux while the Arduino is a micro controller board made specifically for easy prototyping of electronic devices.
 
 The Raspberry Pi comes with internet connectivity even in its more basic models and is a cheaper option than the Arduino Uno where you need to add a wifi-/ethernet-shield. However, the Arduino has better capabilities for wiring up inputs/outputs and this, together with that we are already familiar with development for the Arduino platform, make it better suited to be the brains of the 'IoT-plant'.
 
-## Internet connectivity
+### Internet connectivity
 
 To let the Arduino communicate to the Firebase cloud it must be connected to the internet.  There are a few different options for doing this.
 
-### Wifi-/Ethernet-shield
+**Wifi-/Ethernet-shield**
 An extra module is placed on top of a common Arduino Uno. This can connect to the internet through either wifi or a ethernet cable. Wifi will probably be better for the mobility of the finished object. Even while the object itself will be stationary and wired up to a electric outlet it is much preferred to not have to draw an ethernet cable outdoors. That said, Mah's wifi-coverage/connection is not the best. (Hopefully the new building will be equipped with new routers.)
 
 An Arduino Uno costs 200 sek.
 A shield will cost around 400-600 sek.
 
-### Arduino Yún
+**Arduino Yún**
 This Arduino board comes equipped with both wifi antennas and a ethernet jack. This negates the problem of how it needs to be connected and depending on the situation it can take either or.
 
 It costs 500 sek on Arduino's store page.
 
-### Using both Arduino AND Raspberry Pi
+**Using both Arduino AND Raspberry Pi**
 
 Here is an example from Firebase's blog where both the Raspberry Pi and Arduino Uno are combined to create an IoT object.
-https://www.firebase.com/blog/2014-09-22-realtime-iot-dev-with-firebase.html
+[[https://www.firebase.com/blog/2014-09-22-realtime-iot-dev-with-firebase.html]]
 
-## Firebase integration
 
-User communication
+###User communication
 for user interaction with object
 
-### NFC
+**NFC**
 
-### Bluetooth
+**Bluetooth**
 
-### QR codes
+**QR codes**
 Alternatively use QR codes and pass user input (when user scans the QR code) through Firebase
 
-## User feedback
+### User feedback
 To give instant feedback to users interacting with the object
 
-### LEDs/Lights
+**LEDs/Lights**
+
+##Software
+### Firebase integration
 
 ## Costs
