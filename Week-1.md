@@ -19,12 +19,15 @@ The goals for the first week are:
 * Chose one GitHub-wiz in the group, plan and carry out an at least 1h session during the week to get everyone up and running with basic git.
 
 ##Deliverables this week
-(WiKi refers to the Wiki in the app repository, everything there should be in markdown and no external documents like pdf’s etc.)
+
 1. Group contract.
 2. Feasibility study.
 3. Research report.
 4. Detailed concept description on Wiki.
 5. Updated Trello.
 6. Product backlog on Trello
+
 Presentation Friday 8/5
 15 minutes concept presentation
+
+(WiKi refers to the Wiki in the app repository, everything there should be in markdown and no external documents like pdf’s etc.)
