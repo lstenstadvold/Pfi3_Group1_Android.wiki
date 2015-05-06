@@ -74,5 +74,8 @@ Using GPIO on Raspberry Pi to blink an LED<br>
 LED Blinking with Raspberry Pi<br>
 [[http://www.instructables.com/id/Blinking-LED-with-Raspberry-Pi-1/]]
 
-Tutorial on how to connect Arduino to Firebas using a computer
-[[https://medium.com/code-zen/intro-to-iot-with-arduino-firebase-and-angular-js-ea08c70f41ef]]
+**How to connect Arduino to Firebas using a computer**<br>
+Interact With the Web in Real-time Using Arduino, Firebase and Angular.js<br>
+[[https://medium.com/code-zen/intro-to-iot-with-arduino-firebase-and-angular-js-ea08c70f41ef]]<br>
+Arduino YUN, AngularJS and Firebase (with CURL): realtime data<br>
+[[http://www.fabiobiondi.com/blog/2014/02/arduino-yun-angularjs-and-firebase-with-curl-realtime-data/]]
