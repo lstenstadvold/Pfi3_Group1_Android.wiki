@@ -56,13 +56,13 @@ The easiest way to implement NFC capabilities in the IoT object would be to use 
 
 Such a shield will cost around 300-400 sek.
 
-The Adafruit-PN532 library
+The Adafruit-PN532 library<br>
 [[https://learn.adafruit.com/adafruit-pn532-rfid-nfc/arduino-library]]
 
-Some really useful information about NFC
+Some really useful information about NFC<br>
 [[https://learn.adafruit.com/adafruit-pn532-rfid-nfc/about-nfc]]
 
-RFID vs. NFC: What’s the Difference?
+RFID vs. NFC: What’s the Difference?<br>
 [[http://blog.atlasrfidstore.com/rfid-vs-nfc]]
 
 **Bluetooth**
