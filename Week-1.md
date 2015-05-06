@@ -14,6 +14,7 @@ The goals for the first week are:
 * Invite + Lars (K3larra), Job (JobLeonard) and Jaffar (Jeff87) to all GitHub repositories. 
 * Read the firebase documentation and test some of the examples.
 ￼￼
+---
 
 * Research the concept (benchmarking, field studies, etc.). o Detail the concept.
 * Decide and document a graphical profile.
