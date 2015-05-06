@@ -11,10 +11,10 @@ The goals for the first week are:
 * Fork, run and investigate the example app (Android Studio) https://github.com/k3larra/Pfi3_2015_Klara_S
 * Fork, run and investigate the example Java/Swing project (Eclipse) https://github.com/k3larra/ScreenSwing
 * Create your groups own firebase account and change in the code so the examples above work towards your groups firebase instance.
-* Invite + Lars (K3larra), Job (JobLeonard) and Jaffar (Jeff87) to all GitHub repositories. 
+* Invite + Lars (K3larra), Job (JobLeonard) and Jaffar (Jeff87) to all GitHub repositories.
 * Read the firebase documentation and test some of the examples.
-￼￼
----
+
+4. Research and concept development
 
 * Research the concept (benchmarking, field studies, etc.). o Detail the concept.
 * Decide and document a graphical profile.
