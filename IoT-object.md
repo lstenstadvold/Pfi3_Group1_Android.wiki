@@ -13,9 +13,11 @@ The primary abilities of this object are:
 ## Object parts
 ### Base module
 
-There are two very common options for creating an internet connected object that can register user input; by using an Arduino or by using a Raspberry Pi. The Raspberry Pi is a small single board computer running a version of Linux while the Arduino is a micro controller board made specifically for easy prototyping of electronic devices. Both have general input/output pins.
+There are two very common options for creating an internet connected object that can register user input; by using an Arduino or by using a Raspberry Pi. The Raspberry Pi is a small single board computer running a version of Linux while the Arduino is a micro controller board made specifically for easy prototyping of electronic devices. Both have general purpose input/output (GPIO) pins.
 
 The Arduino has better capabilities for wiring up inputs/outputs and this, together with that we are already familiar with development for the Arduino platform, make it better suited to be the brains of the 'IoT-plant'. The Raspberry Pi, however, comes with better internet connectivity even in its more basic models and is a cheaper option than the Arduino Uno where you need to add a wifi-/ethernet-shield. A cheap wifi dongle can be plugged directly into the Pi.
+
+Arduino executes in real time where as Raspberry Pi multitasks. This can result in flicker occuring while using a Pi for GPIO depending on processor priorities.
 
 ### Internet connectivity
 
