@@ -62,3 +62,6 @@ To give instant feedback to users interacting with the object
 
 
 ## Costs
+
+## Links
+[[https://www.firebase.com/blog/2014-09-22-realtime-iot-dev-with-firebase.html]]
