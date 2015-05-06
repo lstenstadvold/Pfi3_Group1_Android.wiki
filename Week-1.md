@@ -1,6 +1,7 @@
 # Project Week 1: The Concept
 
 The goals for the first week are:
+
 1. Detail and ground the concept so you can start building the following week.
 2. Make a feasibility study, to understand what is technically feasible for you.
 3. Set up all practical digital tools and move into your project room.
