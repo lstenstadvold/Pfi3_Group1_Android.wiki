@@ -8,6 +8,7 @@
 * [[Benchmark]]
 * [[Location & context]]
 * [[IoT object]]
+* [[Feasibility study]]
 
 **Concept**
 * [[Specifications]]
