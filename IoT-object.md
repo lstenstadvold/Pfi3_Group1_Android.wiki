@@ -68,9 +68,10 @@ To give instant feedback to users interacting with the object
 ## Links
 [[https://www.firebase.com/blog/2014-09-22-realtime-iot-dev-with-firebase.html]]
 
-**Using GPIO on Raspberry Pi to blink an LED**
-How to wire up an led to a Raspberry Pi
+**How to wire up an led to a Raspberry Pi**
+Using GPIO on Raspberry Pi to blink an LED<br>
 [[http://www.rpiblog.com/2012/09/using-gpio-of-raspberry-pi-to-blink-led.html]]
+LED Blinking with Raspberry Pi<br>
 [[http://www.instructables.com/id/Blinking-LED-with-Raspberry-Pi-1/]]
 
 Tutorial on how to connect Arduino to Firebas using a computer
