@@ -1,6 +1,7 @@
 **[[Home]]**
-* [[Design brief]]
 * [[Concept overview]]
+* [[Design brief]]
+* [[Week 1]]
 
 **Research**
 * [[Benchmark]]
