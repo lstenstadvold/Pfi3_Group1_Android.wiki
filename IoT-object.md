@@ -68,6 +68,7 @@ RFID vs. NFC: What’s the Difference?<br>
 **Bluetooth**
 
 **QR codes**
+
 Alternatively use QR codes and pass user input (when user scans the QR code) through Firebase
 
 ### User feedback
