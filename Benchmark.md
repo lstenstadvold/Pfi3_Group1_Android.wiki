@@ -54,7 +54,7 @@ luminosity is the total amount of energy emitted by astronomical object, such as
 *Permittivity - also called electric permittivity, is a constant of proportionality that exists between electric displacement and electric field intensity.* 
 
 
-##Treasure Hunt Apps#
+##Scavenger & Treasure Hunt Apps#
 **MUNZEE**
 <br>Munzee is a real world scavenger hunt game where items are found in the real world and captured using the smartphone. The game uses QR code technology in addition to device GPS location, to prove the find.  You then level up and gain rank based on your score. Points are obtained by capturing other people's munzees or when your deployed munzees are captured by someone else.
 Munzees must contain a QR code but can come in any size or shape. These are often printed on weatherproof stickers and can be hidden anywhere. The essential gameplay of this game are the GPS coordinates and the QR code. 
