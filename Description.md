@@ -41,11 +41,17 @@ The garden would reward the user by triggering the light and sound display.
 _Treesure Hunt _is as concept developed with help of different technologies and operative system platforms:
 
 **- Arduino **connected to the Internet (to a server connected to Firebase) to control the light installation aspect for the IoT Tree
+
 **- QR code **technology used as checkpoints for the treasure point
+
 **- NFC** technology as a way to interact with the IoT tree, registering the user’s mobile phone as input
+
 **- Android Studio** to create the interface and logic of the application
+
 **- Eclipse** and **Swing** for creating the interface and logic of the public screen
+
 **- Firebase **to manage real-time updates between each of the product’s components (IoT tree, app, screen)
+
 **- Graphic design software **to develop images, animations, and other graphical aspects of the design
 
 ## Concept modules
