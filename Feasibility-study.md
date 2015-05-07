@@ -14,7 +14,7 @@ We want to get people studying at MAH to visit the garden and to make it beautif
 
 **Timeline**
 
-The project is meant to be done in a 5 weeks, including the phase of development, testing and refining. The first week will compose of benchmarking, feasibility research, and concept development. The second and third week consists of the actual implementation of all the project’s components (code, physical prototyping, graphic design etc.). The fourth week will be devoted to user testing, and during the last week we will fix bugs and refine the project for the final presentation.
+The project is meant to be done in a 5 weeks, including the phase of development, testing and refining. Each week will culminate in a presentation for the rest of the class, a Sprint Demo. The first week will compose of benchmarking, feasibility research, and concept development. The second and third week consists of the actual implementation of all the project’s components (code, physical prototyping, graphic design etc.). The fourth week will be devoted to user testing, and during the last week we will fix bugs and refine the project for the final presentation.
 
 **Resources**
 
@@ -36,4 +36,3 @@ Human:
 * Mentor that is an expert in design methodology and can help with organizing the group to meet their design goals
 
 **Project Process** – How will the project flow? Include flow charts showing project stages.
-
