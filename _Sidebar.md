@@ -13,5 +13,6 @@
 **Concept**
 * [[Specifications]]
 * [[Description]]
+* [[Graphic Profile]]
 
 **[[Links]]**
