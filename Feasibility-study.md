@@ -35,4 +35,9 @@ Human:
 * Mentor with knowledge of available resources in special fields and contact with experts that may be of assistance
 * Mentor that is an expert in design methodology and can help with organizing the group to meet their design goals
 
-**Project Process** – How will the project flow? Include flow charts showing project stages.
+**Project Process**
+
+The development of the concept is going to be done in four weeks (4 sprints) and is going to be divided into three parts:
+1: Concept/system building (2 weeks)
+2: User testing (1 week)
+3: Bug fixes, clean and finish to present (1 week)
