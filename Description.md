@@ -18,7 +18,7 @@ The goal of this concept is to attract people to the garden area, offering them 
 
 ## Location context
 
-_Treesure Hunt _is meant to be located at the rooftop of Niagara, the new MAH building. The idea is to make that green recreational area more enjoyable for those in need of a fun break or just to relax and enjoy the environment at roof top garden.
+_Treesure Hunt_ is meant to be located at the rooftop of Niagara, the new MAH building. The idea is to make that green recreational area more enjoyable for those in need of a fun break or just to relax and enjoy the environment at roof top garden.
 
 The concept is also meant to create interactive light decorations during holiday seasons in where the daylight time is shorter and the experience can be better appreciated on darker days.
 
