@@ -49,10 +49,10 @@ http://www.socialscavenger.com/game-play.html
 https://play.google.com/store/apps/details?id=com.socialscavenger.ss
 
 
-
+<br>
 The apps mentioned above have some kind of reward for the users. Take for instance Checkpoints and Shopkick that offer users deals and gift cards. For Social Scavenger and Kikaklu it is the social aspect and for Munzee it is the entertainment and game elements. Based on Shopkick’s many positive customer reviews, the app is easy to use and has a concept that their users think is great. 
 
-These things are worth taking into consideration, mobile apps need to be intuitive for a nice experience. You can achieve great user experience by combining a good concept with good usability. The reward is what motivates the users to perform the action again and that is what we need to provide the users by developing a motivation for them to use the app.
+These things are worth taking into consideration, mobile apps need to be intuitive for a nice experience. You can achieve great user experience by combining a good concept with good usability. The reward is what motivates the users to perform the action again and that is what we need to provide the users by developing a motivation for them to use the app. </br>
 
 
 
