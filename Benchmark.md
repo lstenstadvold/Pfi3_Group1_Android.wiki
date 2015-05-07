@@ -1,3 +1,6 @@
+Online research was done to get an overview of what has been done and what kind of products that exist in the market today. This is to get more inspiration and further knowledge about this area. 
+
+
 IoT Research of Plants
 http://www.reddit.com/r/arduino/comments/1o30zs/talk_to_a_plant_or_it_dies/
 We are testing the hypothesis that speaking to a plant helps it grow. Send it a tweet from the site or using #talktoaplant on twitter and hear your tweet spoken directly to the plant through the power of Arduino!
