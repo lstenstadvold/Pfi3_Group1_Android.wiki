@@ -38,4 +38,4 @@ The development of the concept is going to be done in four weeks (4 sprints) and
 
 **Conclusions**
 
-(COMPLETE)
+After considering all the possibilities, pro's and con's regarding the idea we wanted to develop, we decided that the concept is possible to be done with all the technological aspects, tested and polished in a four week period. There is going to be certain details that could be up to discussion for later consideration (ex. Sound, NFC, etc) and that could be either modified or supressed.
