@@ -99,6 +99,14 @@ A Museum Mobile Game for Children Using QR-Codes<br>
 Site to generate  customizable QR code<br>
 [[https://www.unitag.io/qrcode]]
 
+Ways to use QR codes<br>
+http://www.engadget.com/2013/12/12/borderlands2-qr-code-mobile-app/
+
+http://www.scandit.com/2013/01/10/top-5-creative-uses-of-qr-codes/
+
+https://support.guidebook.com/hc/en-us/articles/202891284-Scavenger-Hunt-Game-QR-Code-Game-
+
+http://www.thegrocer.co.uk/home/topics/technology-and-supply-chain/guinness-shows-pure-genius-with-qr-codes/228863.article
 
 ### User feedback
 To give instant feedback to users interacting with the object
