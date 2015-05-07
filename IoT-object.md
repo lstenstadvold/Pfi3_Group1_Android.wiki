@@ -65,11 +65,40 @@ Some really useful information about NFC<br>
 RFID vs. NFC: What’s the Difference?<br>
 [[http://blog.atlasrfidstore.com/rfid-vs-nfc]]
 
+A User Interaction Model for NFC Enabled Applications<br>
+[[http://anokwa.com/publications/2007_PERCOM_NFCInteraction_Paper.pdf]]<br>
+"NFC works via magnetic field induction and is designed for simple and safe transfer of data between compatible devices. Effective range is limited to 20
+centimeters and data transfer rates peak at 424 kbits/s making it a good technology for scan/touch interactions. NFC goes beyond RFID in that it is a symmetric protocol. Readers can read from tags and other readers directly."
+
+Touch Computing: Simplifying Human to Environment Interaction through NFC Technology<br>
+[[http://www.researchgate.net/profile/Juan-Ignacio_Vazquez/publication/237663429_Touch_Computing_Simplifying_Human_to_Environment_Interaction_through_NFC_Technology/links/02e7e529c5994913a9000000.pdf]]<br>
+"NFC [3][9] is a short-range wireless connectivity standard that has evolved from a combination of contactless, identification, and networking technologies. The NFC range extends to approximately 20 cm and it is complementary to existing longer range wireless technologies, such as Bluetooth and Wi-Fi. NFC operates in the unregulated radio-frequency band of 13.56 MHz and is interoperable with existing contactless smartcard and RFID standards. A typical exchange using NFC involves an initiator device that initiates and controls the exchange of data and a target device that answers the request from the initiator. The data acquired is usually very precise and structured. It is an open interface platform that allows fast and automatic set-up of wireless networks, which also works as a virtual connector for existing cellular, Bluetooth and wireless 802.11 devices."
+(...)
+"The adoption of NFC technology through touch interaction, assisted in Java platforms with the MIDP 2.0 Push Registry, will simplify the activation and automatic configuration of sessions with surrounding services. This has been proved by the adoption of the Touch Computing paradigm within our Internet-of-Things enabling platform, namely Sentient Graffiti."
+
+
 **Bluetooth**
 
 **QR codes**
 
 Alternatively use QR codes and pass user input (when user scans the QR code) through Firebase
+
+Applying QR code in augmented reality application<br>
+[[https://vimeo.com/69527068]]
+
+Generating QR code<br>
+[[http://phaisarn.com/pdf/CNF-2010-07.pdf]]<br>
+“Nowadays, mobile phones with built-in camera are wildly used to recognize the QR code [1-4]. There have been many URL shortening services that automatically generate QR code links to websites such as Goo.gl [5] and Bit.ly [6]. Goo.gl is the first introduced URL shortening service that provides automatically generates QR codes. “
+
+A Museum Mobile Game for Children Using QR-Codes<br>
+[[http://www.researchgate.net/profile/Giorgia_Di_Romano/publication/221238522_A_museum_mobile_game_for_children_using_QR-codes/links/09e4150a1040b4bac7000000.pdf]]<br>
+“The code can be read by the camera of a normal cellular phone. The QR code can contain an URL as well, so that the phone can connect to a web site.  “
+(...)					
+“The game requires solving a number of riddles related to museum’s topics. Decoding the first QR Code, first riddle is visualized. The student who solves the riddle has to photograph the a QR Code labelling the solution, i.e. an object to be searched in the museum (Figure 2). An example of riddle might be: “Look for who invented the telephone”. In such case, on a bust or imageof A.G.Bell there will be a code to photograph that will take to the answer to be visualized on the phone: “Alexander Graham Bell invented the phone in 1876”. This will confirm the answer, and give more information or curiosities about the topic, in this case the year of the invention. By photographing the right code, the student will also receive a secret letter, which will be stored, and the next riddle. Otherwise, the student gets an error message and can try again. 
+
+Site to generate  customizable QR code<br>
+[[https://www.unitag.io/qrcode]]
+
 
 ### User feedback
 To give instant feedback to users interacting with the object
