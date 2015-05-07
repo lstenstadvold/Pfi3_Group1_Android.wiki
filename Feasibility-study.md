@@ -38,6 +38,9 @@ Human:
 **Project Process**
 
 The development of the concept is going to be done in four weeks (4 sprints) and is going to be divided into three parts:
+
 1: Concept/system building (2 weeks)
+
 2: User testing (1 week)
+
 3: Bug fixes, clean and finish to present (1 week)
