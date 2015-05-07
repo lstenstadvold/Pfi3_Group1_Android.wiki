@@ -18,15 +18,6 @@ The project is meant to be done in a 5 weeks, including the phase of development
 
 **Resources**
 
-IT/Technical:
-* Arduino connected to the Internet (to a server connected to Firebase) to control the light installation aspect for the IoT Tree
-* QR code technology used as checkpoints for the treasure point
-* NFC technology as a way to interact with the IoT tree, registering the user’s mobile phone as input
-* Android Studio to create the interface and logic of the application
-* Eclipse and Swing for creating the interface and logic of the public screen
-* Firebase to manage real-time updates between each of the product’s components (IoT tree, app, screen)
-* Graphic design software to develop images, animations, and other graphical aspects of the design
-
 Human:
 * Group members with special interest/expertise in designing graphics
 * Group members with special interest/expertise in physical prototyping and Arduino
@@ -44,3 +35,7 @@ The development of the concept is going to be done in four weeks (4 sprints) and
 2: User testing (1 week)
 
 3: Bug fixes, clean and finish to present (1 week)
+
+**Conclusions**
+
+(COMPLETE)
