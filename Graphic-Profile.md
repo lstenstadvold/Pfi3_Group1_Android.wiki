@@ -7,15 +7,15 @@
 
 
 ####Font <br>
-
+<a href="http://imgur.com/3odBD0Y"><img src="http://i.imgur.com/3odBD0Y.png" height="50%" width="50%" title="source: imgur.com" /></a>
 
 Font size 
 Mobile device:  
 Title size - 40 sp  
-Body text - 18 sp  
+Body text - 18 sp   
 
 
 
-####Colors <br>
+####Colors
 <a href="http://imgur.com/534z9wQ"><img src="http://i.imgur.com/534z9wQ.png" title="source: imgur.com" /></a>
    
