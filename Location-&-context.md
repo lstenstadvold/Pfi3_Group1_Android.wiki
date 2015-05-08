@@ -6,6 +6,10 @@ The garden was designed to give an open-air area on where to take breaks; locate
 
 Images from the garden:
 
-(add 3 images)
+<a href="http://imgur.com/Kk3nK09"><img src="http://i.imgur.com/Kk3nK09.jpg" height="50%" width="50%" title="source: imgur.com" /></a>
+
+<a href="http://imgur.com/dwk2FK9"><img src="http://i.imgur.com/dwk2FK9.png"  height="50%" width="50%"  title="source: imgur.com" /></a>
+
+<a href="http://imgur.com/0cLRod5"><img src="http://i.imgur.com/0cLRod5.png"height="50%" width="50%" title="source: imgur.com" /></a>
 
 Source of the images: Mahskara: Malmö Högskolas Studentmagasin #84 (2015), page 7.
