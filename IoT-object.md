@@ -123,7 +123,9 @@ To give instant feedback to users interacting with the object
 ## Costs
 
 Arduino Uno: 200 sek.
-Arduino Ethernet shield: around 400-600 sek.
+
+Arduino WiFi shield: around 400-600 sek.
+
 NFC Arduino shield: around 300-400 sek.
 
 
