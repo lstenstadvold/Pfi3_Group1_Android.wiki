@@ -44,7 +44,6 @@ Here is an example from Firebase's blog where both the Raspberry Pi and Arduino 
 
 ### Firebase integration
 
-**REST api**
 
 
 ###User communication
@@ -76,8 +75,6 @@ Touch Computing: Simplifying Human to Environment Interaction through NFC Techno
 (...)
 "The adoption of NFC technology through touch interaction, assisted in Java platforms with the MIDP 2.0 Push Registry, will simplify the activation and automatic configuration of sessions with surrounding services. This has been proved by the adoption of the Touch Computing paradigm within our Internet-of-Things enabling platform, namely Sentient Graffiti."
 
-
-**Bluetooth**
 
 **QR codes**
 
