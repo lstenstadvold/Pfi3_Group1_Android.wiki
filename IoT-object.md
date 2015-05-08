@@ -45,6 +45,15 @@ Here is an example from Firebase's blog where both the Raspberry Pi and Arduino 
 ### Firebase integration
 
 
+"Firebase uses only HTTPS for security reasons and my Arduino Uno’s microprocessor don’t have enough power for that. In this link you can read what a member of firebase team says about the ssl support. The idea to bypass this issue is to proxy the requests through a server that can speak ssl. In order to achieve this I used the Firebase PHP library that you can find here. Think of it like this Arduino->Php website->Firebase."
+[Store Arduino data to Firebase database [Howto]](http://devacron.com/arduino-firebase/)
+
+[Realtime Internet of Things Development with Firebase](https://www.firebase.com/blog/2014-09-22-realtime-iot-dev-with-firebase.html)
+A simple project that uses an Arduino connected to Firebase to light up LED's. 
+
+[Interact With the Web in Real-time Using Arduino, Firebase and Angular.js](https://medium.com/code-zen/intro-to-iot-with-arduino-firebase-and-angular-js-ea08c70f41ef)
+A project that exemplifies how to integrate Firebase with Arduino. 
+
 
 ###User communication
 for user interaction with object
@@ -112,6 +121,11 @@ To give instant feedback to users interacting with the object
 
 
 ## Costs
+
+Arduino Uno: 200 sek.
+Arduino Ethernet shield: around 400-600 sek.
+NFC Arduino shield: around 300-400 sek.
+
 
 ## Links
 [[https://www.firebase.com/blog/2014-09-22-realtime-iot-dev-with-firebase.html]]
