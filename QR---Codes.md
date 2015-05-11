@@ -1,0 +1,1 @@
+Images of the QR - codes we will use. svg format?
