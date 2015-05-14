@@ -1,1 +1,1 @@
-<a href="http://imgur.com/oDv4ruY"><img src="http://i.imgur.com/oDv4ruY.jpg" height="80%" width="80%" title="source: imgur.com" /></a>
+<a href="http://imgur.com/oDv4ruY"><img src="http://i.imgur.com/oDv4ruY.jpg" title="source: imgur.com" /></a>
