@@ -15,4 +15,10 @@
 * [[Description]]
 * [[Graphic Profile]]
 
+**Resources**
+* [[UML]]
+* [[Firebase Diagram]]
+* [[Animations]]
+* [[QR Codes]]
+
 **[[Links]]**
