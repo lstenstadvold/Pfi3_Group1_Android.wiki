@@ -19,6 +19,6 @@
 * [[UML]]
 * [[Firebase Diagram]]
 * [[Animations]]
-* [[QR Codes]]
+[QR Codes](https://github.com/lstenstadvold/Pfi3_Group1_Android/wiki/QR---Codes)
 
 **[[Links]]**
