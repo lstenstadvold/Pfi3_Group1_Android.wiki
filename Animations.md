@@ -1,1 +1,1 @@
-Info about the animations
+Info about the animations soon to come
