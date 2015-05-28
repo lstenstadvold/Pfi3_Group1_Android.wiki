@@ -1,15 +1,16 @@
 ###Group  1 
 
-####Logotype 1.0 <br>
+####Primary Logotype 1.0 <br>
+<a href="http://imgur.com/QfKSC4T"><img src="http://i.imgur.com/QfKSC4T.png" title="source: imgur.com" /></a>
 
-<a href="http://imgur.com/xx8zzJu"><img src="http://i.imgur.com/xx8zzJu.png" height="30%" width="30%" title="source: imgur.com" /></a>
-<a href="http://imgur.com/vi33PhG"><img src="http://i.imgur.com/vi33PhG.png" height="30%" width="30%" title="source: imgur.com" /></a>   
+####Secondary Logotype Logotype 1.0 <br>
+<a href="http://imgur.com/HuR46xK"><img src="http://i.imgur.com/HuR46xK.png" height="30%" width="30%" title="source: imgur.com" /></a>
 
-####Logotype 1.1 <br>
-<a href="http://imgur.com/8hxjxHN"><img src="http://i.imgur.com/8hxjxHN.png" height="30%" width="30%" title="source: imgur.com" /></a>
+####Icons 1.1 <br>
+<a href="http://imgur.com/tmcnKGR"><img src="http://i.imgur.com/tmcnKGR.png" title="source: imgur.com" /></a>
 
 ####Font <br>
-<a href="http://imgur.com/3odBD0Y"><img src="http://i.imgur.com/3odBD0Y.png" height="50%" width="50%" title="source: imgur.com" /></a>
+<a href="http://imgur.com/ZZjrBrq"><img src="http://i.imgur.com/ZZjrBrq.png" title="source: imgur.com" /></a>
 
 Font size 
 Mobile device:  
@@ -19,5 +20,4 @@ Body text - 18 sp
 
 
 ####Colors
-<a href="http://imgur.com/534z9wQ"><img src="http://i.imgur.com/534z9wQ.png" title="source: imgur.com" /></a>
-   
+<a href="http://imgur.com/rsu8LH6"><img src="http://i.imgur.com/rsu8LH6.png" title="source: imgur.com" /></a>
